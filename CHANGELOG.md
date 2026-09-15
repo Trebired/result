@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.1
+
+- Moved to `@trebired/logger-adapter` 0.6.0, which depends on `@trebired/logger` 3.0.0.
+- Updated the shipped `.trebired/logger/config.ts` `forVersion` to `3.0.0`. The logger checks `forVersion` by major and minor version, so under `@trebired/logger` 3.0 the old `2.7.0` value failed the check and this package's log prefix was dropped.
+
 ## 1.4.0
 
 - Added the `translate({ bundle, key, language, variables })` responder hook and the `ResultTranslateInput` type. It runs before the built-in lookup, so an application can hand result messages to a full formatter such as `@trebired/i18n`. The built-in lookup only reads string templates, so a plural message (`{ one, few, many, other }`) or a grammar pipe in a result bundle printed the key instead of the text. Returning `null`, `undefined` or an empty string falls back to the built-in lookup, so responders without the hook behave as before.
