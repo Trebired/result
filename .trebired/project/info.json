@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "category": "package",
+  "subcategory": "core",
+  "status": "active",
+  "npm": "@trebired/result",
+  "description": {
+    "en": "One shape for results, responses and failure traces across services.",
+    "cs": "Jednotný tvar výsledků, odpovědí a stop po chybách napříč službami."
+  }
+}
